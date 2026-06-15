@@ -240,3 +240,4 @@ For private job-level containers, include credentials in the `container` block b
 ## Why wrapper images?
 
 Rebuilding Semgrep, Trivy, and Conftest from source would increase maintenance burden and can make behavior drift from upstream. Wrapper images are the right starting point for your stated goal: supply-chain hardening with minimal functional changes.
+
